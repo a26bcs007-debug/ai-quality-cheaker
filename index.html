@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Prompt Quality Checker</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- External JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>✦ AI Prompt Quality Checker</h1>
+        <p>Evaluate your AI prompts and improve your prompt engineering skills.</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Left Side: Prompt Input -->
+        <section class="card input-section">
+
+            <h2>Enter Your Prompt</h2>
+            <p>Paste or type your AI prompt below.</p>
+
+            <textarea
+                id="promptInput"
+                placeholder="Enter your AI prompt here..."
+            ></textarea>
+
+            <div class="buttons">
+                <button id="checkBtn">Check Prompt</button>
+                <button id="sampleBtn">Load Sample Prompt</button>
+                <button id="clearBtn">Clear</button>
+            </div>
+
+            <p id="errorMessage" class="error"></p>
+
+        </section>
+
+        <!-- Right Side: Analysis Results -->
+        <section class="card result-section">
+
+            <h2>Prompt Analysis Results</h2>
+
+            <div id="emptyState">
+                <p>Your analysis results will appear here.</p>
+            </div>
+
+            <div id="results" hidden>
+
+                <div class="score-card">
+                    <h3>Your Prompt Score</h3>
+                    <div class="score">
+                        <span id="score">0</span>/100
+                    </div>
+                    <h3 id="rating"></h3>
+                </div>
+
+                <h3>Progress</h3>
+
+                <div class="progress-container">
+                    <div id="progressBar"></div>
+                </div>
+
+                <p id="progressText">0%</p>
+
+                <h3>Component Checklist</h3>
+
+                <div id="componentResults"></div>
+
+                <div class="suggestions">
+                    <h3>Improvement Suggestions</h3>
+                    <ul id="suggestionList"></ul>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>AI Prompt Quality Checker | Designed for College Students</p>
+    </footer>
+
+</body>
+</html>
